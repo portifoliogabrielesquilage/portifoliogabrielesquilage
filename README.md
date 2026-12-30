@@ -2,14 +2,8 @@
 
 ### Quality Assurance | Software Engineering | Test Automation
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/portifoliogabrielesquilage](https://github.com/portifoliogabrielesquilage)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/portifoliogabrielesquilage/qaorchestrator](https://github.com/portifoliogabrielesquilage/qaorchestrator)">
-&#x20;   \<img src="[https://img.shields.io/badge/Featured_Project-QAOrchestrator-2563EB?style=for-the-badge&logo=github](https://img.shields.io/badge/Featured_Project-QAOrchestrator-2563EB?style=for-the-badge\&logo=github)" alt="Featured Project: QAOrchestrator" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/portifoliogabrielesquilage)
+[![QAOrchestrator](https://img.shields.io/badge/Featured_Project-QAOrchestrator-2563EB?style=for-the-badge&logo=github)](https://github.com/portifoliogabrielesquilage/qaorchestrator)
 
 ---
 
@@ -43,13 +37,11 @@ My main project is currently **QAOrchestrator**, a local ecosystem of specialize
 
 ### Multi-Agent Quality Assurance Ecosystem
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python" />
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)" alt="FastAPI" />
-&#x20; \<img src="[https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)" alt="LangGraph" />
-&#x20; \<img src="[https://img.shields.io/badge/Ollama-000000?style=flat-square](https://img.shields.io/badge/Ollama-000000?style=flat-square)" alt="Ollama" />
-&#x20; \<img src="[https://img.shields.io/badge/Local_AI-7C3AED?style=flat-square](https://img.shields.io/badge/Local_AI-7C3AED?style=flat-square)" alt="Local AI" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
+![Local AI](https://img.shields.io/badge/Local_AI-7C3AED?style=flat-square)
 
 **QAOrchestrator** is a local multi-agent ecosystem focused on supporting and automating different activities within the Quality Assurance lifecycle.
 
@@ -70,28 +62,28 @@ Rather than relying on a single general-purpose agent, the architecture separate
 
 ### Specialized Agents
 
-| Agent               | Responsibility                     |
-| ------------------- | ---------------------------------- |
-| QA Analyst          | QA analysis and assessment         |
-| QA Orchestrator     | Workflow coordination              |
-| Project Analyst     | Project and repository analysis    |
-| Test Designer       | Test strategy and test case design |
-| Automation Engineer | Test automation activities         |
-| Bug Investigator    | Defect investigation               |
-| QA Reviewer         | Review and quality assessment      |
-| Security Tester     | Security-oriented testing          |
+| Agent | Responsibility |
+|---|---|
+| QA Analyst | QA analysis and assessment |
+| QA Orchestrator | Workflow coordination |
+| Project Analyst | Project and repository analysis |
+| Test Designer | Test strategy and test case design |
+| Automation Engineer | Test automation activities |
+| Bug Investigator | Defect investigation |
+| QA Reviewer | Review and quality assessment |
+| Security Tester | Security-oriented testing |
 
 ### Architecture & Technologies
 
-| Technology | Application                         |
-| ---------- | ----------------------------------- |
-| Python     | Main development language           |
-| FastAPI    | API layer                           |
-| LangGraph  | Agent orchestration                 |
-| Ollama     | Local model execution               |
-| Qwen3      | Default language model              |
-| Textual    | CLI/TUI interface                   |
-| SSE        | Asynchronous progress communication |
+| Technology | Application |
+|---|---|
+| Python | Main development language |
+| FastAPI | API layer |
+| LangGraph | Agent orchestration |
+| Ollama | Local model execution |
+| Qwen3 | Default language model |
+| Textual | CLI/TUI interface |
+| SSE | Asynchronous progress communication |
 
 ### Engineering & Quality Practices
 
@@ -114,7 +106,7 @@ The README documents the completion of phases 1–10.
 
 ### Repository
 
-\<p align="center">   \<a href="[https://github.com/portifoliogabrielesquilage/qaorchestrator](https://github.com/portifoliogabrielesquilage/qaorchestrator)">     \<img src="[https://img.shields.io/badge/Explore_QAOrchestrator-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore_QAOrchestrator-181717?style=for-the-badge\&logo=github)" alt="Explore QAOrchestrator" />   \</a> \</p>
+[![Explore QAOrchestrator](https://img.shields.io/badge/Explore_QAOrchestrator-181717?style=for-the-badge&logo=github)](https://github.com/portifoliogabrielesquilage/qaorchestrator)
 
 ---
 
@@ -134,12 +126,8 @@ The README documents the completion of phases 1–10.
 
 ## 📊 GitHub
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=portifoliogabrielesquilage&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=portifoliogabrielesquilage\&show_icons=true\&theme=github_dark\&hide_border=true)" alt="GitHub statistics" />
-\</p>
+![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=portifoliogabrielesquilage&show_icons=true&theme=github_dark&hide_border=true)
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building software with quality, structure, and reliability in mind.\</i>
-\</p>
+*Building software with quality, structure, and reliability in mind.*
